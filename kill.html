@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Pembunuh Panel</title>
+<style>
+  body {font-family: Arial, sans-serif; background:#f5f5f5; text-align:center;}
+  .container {background:white; padding:20px; margin:50px auto; width:300px; border-radius:10px;}
+  input, select, button {margin:10px 0; padding:8px; width:90%;}
+  .success {color:green;}
+  .error {color:red;}
+</style>
+</head>
+<body>
+  <div class="container">
+    <h2>Pembunuh Panel</h2>
+    <input type="text" id="killer" placeholder="Nama pembunuh">
+    <input type="password" id="code" placeholder="Kod 4 digit">
+    <select id="target">
+      <option value="">Pilih mangsa</option>
+      <option value="MUIZZ">MUIZZ</option>
+      <option value="IRFAN">IRFAN</option>
+      <option value="ADIB">ADIB</option>
+      <option value="SALEHA">SALEHA</option>
+      <option value="WANI">WANI</option>
+      <option value="SYFIAA">SYFIAA</option>
+      <option value="IMAN">IMAN</option>
+      <option value="AZIERA">AZIERA</option>
+    </select>
+    <button onclick="sendData()">Bunuh</button>
+    <p id="status"></p>
+  </div>
+
+<script>
+  // URL Google Apps Script anda – masukkan URL sebenar di sini
+  const scriptURL = "https://script.google.com/macros/s/AKfycbzX3mK1o57-lk55b01QRcKHJ09KmEuijFqlPqI23PJYUS4GQQngi6czSywAv696ACSZzA/exec";
+
+  function sendData() {
+    const killer = document.getElementById('killer').value;
+    const code = document.getElementById('code').value;
+    const
